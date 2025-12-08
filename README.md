@@ -9,7 +9,7 @@ Minha sede de conhecimento me impulsiona a sempre buscar novas fronteiras, fazen
 
 ## 🤝 Conecte-se Comigo!
 
-Acredito que a melhor forma de aprender é fazendo e colaborando. Adoraria trocar ideias sobre *tecnologia, **programação, a cultura de **Belém/Pará* (e claro, o melhor açaí! 😉) ou qualquer projeto empolgante que você esteja desenvolvendo.
+Acredito que a melhor forma de aprender é fazendo e colaborando. Adoraria trocar ideias sobre tecnologia, programação, cultura ou qualquer projeto empolgante que você esteja desenvolvendo.
 
 | Plataforma | Link |
 | :--- | :--- |
