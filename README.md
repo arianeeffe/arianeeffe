@@ -1,7 +1,7 @@
 # Olá, sou Ariane Fernandes! 👋
 
 Bem-vindos ao meu espaço digital!
-Paraense papa chibé. Bacharela em Ciência e Tecnologia, pelo o IFPA (Campus Ananindeua). Estudante no Curso Técnico Subsequente em Informática EAD, pelo IFSULDEMINAS (Campus Inconfidentes). Membro do Grupo de Pesquisa Gradiente de Modelagem Matemática e Simulação Computacional - GM²SC, vinculado ao IFPA - Campus Ananindeua (desde 2021). Fui bolsista pelo Meninas na Ciência (PROPPG), com o projeto intitulado "Co Cultivo de embriões bovinos in vitro em meio condicionado por complexos cúmulos oocitos maturos". E sou formada no curso Técnico em Programação de Jogos Digitais, pela Faculdades Integradas Ipiranga.
+Paraense papa chibé. Bacharel em Ciência e Tecnologia, pelo IFPA (Campus Ananindeua) e atualmente sou Mestranda em Engenharia pela UNIPAMPA (Campus Alegrete), estudante no curso Tecnico em Desenvolvimento de Sistemas pelo IFSULDEMINAS (Campus Poços de Caldas), formada no curso Tecnico em Programação de Jogos Digitais.
  
 Minha sede de conhecimento me impulsiona a sempre buscar novas fronteiras, fazendo cursos avulsos em programação, arte e áreas afins. Acredito que a tecnologia, assim como a arte, é uma forma poderosa de expressão e melhoria contínua.
 
